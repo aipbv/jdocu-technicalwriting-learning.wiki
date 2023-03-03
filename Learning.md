@@ -9,7 +9,7 @@
 
 
 
-| [ Rucamalac ](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/RUCAMALAC.jpg)
+| [ Rucamalac ](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/51e6f8af67b535e11d947b7f520a134ae95be514/RUCAMALAC.jpg)
 
 
 
