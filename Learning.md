@@ -6,4 +6,4 @@
 --- | --- | --- |
 | Text | Text | Text
 
-[popaandras3@gmail.com](mailto: popaandras3@gmail.com)
+[popaandras3@gmail.com](mailto:popaandras3@gmail.com)
