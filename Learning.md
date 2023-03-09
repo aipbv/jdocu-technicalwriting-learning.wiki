@@ -15,6 +15,12 @@
 
 ![Rucamalac](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/51e6f8af67b535e11d947b7f520a134ae95be514/RUCAMALAC.jpg)
 
+<div align="left">
+<a href="https://www.youtube.com/watch?v=IAvHjoLxxh8">
+<img src="https://img.youtube.com/vi/IAvHjoLxxh8/0.jpg" style="width:100%,">
+<a/>
+</div>
+
 
 
 
