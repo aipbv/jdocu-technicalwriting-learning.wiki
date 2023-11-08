@@ -32,7 +32,9 @@ Upon accessing the app, the user will see the following:
 ### **From bottom right to bottom left**
 
 **,** - Sub-divides number into decimals (i.e. 1.15 + 1.15 = 2.30)
+
 **0** - Adds a zero to the screen or multiplies an already existing value by 10.
+
 **00** - Adds a zero to the screen or multiplies an already existing value by 100.
 
 **123456789** - shown from bottom left to top right, are the digits that allow the user to add the values for computing.
@@ -40,7 +42,7 @@ Upon accessing the app, the user will see the following:
 
 ## How to add/subtract/divide/multiply numbers.
 
-Upon entering the app, the user adds the first value followed by pressing the button corresponding with the command the user wishes to apply, and then add the second value which will prompt the calculator to show a preview of the result on the screen. By pressing the "=" button, the calculator will show the final result on screen. 
+Upon entering the app, the user adds the first value followed by pressing the button corresponding with the command the user wishes to apply, and then adds the second value which will prompt the calculator to show a preview of the result on the screen. By pressing the "=" button, the calculator will show the final result on screen. 
 
 e.g. Press in sequence digit 1, "+", digit 2, "=". Will show a result of 3.
 
