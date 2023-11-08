@@ -44,5 +44,5 @@ Upon accessing the app, the user will see the following:
 
 Upon entering the app, the user adds the first value followed by pressing the button corresponding with the command the user wishes to apply, and then adds the second value which will prompt the calculator to show a preview of the result on the screen. By pressing the "=" button, the calculator will show the final result on screen. 
 
-e.g. Press in sequence digit 1, "+", digit 2, "=". Will show a result of 3.
+e.g. Pressing in sequence digit 1, "+", digit 2, "=" will show a result of 3.
 
