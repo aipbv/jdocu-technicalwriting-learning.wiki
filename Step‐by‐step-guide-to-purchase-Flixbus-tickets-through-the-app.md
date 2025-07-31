@@ -7,9 +7,8 @@ _Disclaimer: I am not affiliated in any way with Flixbus. This guide is created 
 This guide is created for the Flixbus Android app version: 9.61.0.
 
 ## Table of Contents
-[1. What is FlixBus?](#1-What-is-Flixbus?)
-
-[2. Opening the app](#2-Opening-the-app)
+1. [What is FlixBus?](#1-what-is-flixbus?)
+2. [Opening the app](#2-opening-the-app)
 3. Selecting the departure/destination location
 3.1. Exploring travel options
 3.2. Filtering the search results
@@ -23,8 +22,16 @@ Flixbus is a company launched in 2013, based in Münich, Germany. The company pr
 
 ![Flixbus](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/pexels-vladimirsrajber-29093612.jpg)
 
-Image credit: Vladimir Srajber
+_Image credit: Vladimir Srajber_
 
 ## 2. Opening the app
+
+We will explore each option presented on the display.
+
+
+
+<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/GIF_20250731_123108_303.gif" width="200" align="left" style="margin-right: 150px;">
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+Upon opening the app, you will be greeted with the home screen of the app, which will display the following.
 
 
