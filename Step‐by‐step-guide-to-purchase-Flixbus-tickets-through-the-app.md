@@ -6,6 +6,7 @@ _Disclaimer: I am not affiliated in any way with Flixbus. This guide is created 
 
 This guide is created for the Flixbus Android app version: 9.61.0.
 
+
 ## Table of Contents
 1. [What is FlixBus?](#1-what-is-flixbus?)
 2. [Opening the app](#2-opening-the-app)
@@ -16,6 +17,7 @@ This guide is created for the Flixbus Android app version: 9.61.0.
 5. Seat Selection
 6. Final Steps.
 
+
 ## 1. What is Flixbus?
 
 Flixbus is a company launched in 2013, based in Münich, Germany. The company provides bus transportation in more than 40 countries, spanning four continents, offering services to more than 400 million customers worldwide. It offers a range of budget-friendly options for traveling with a reduced carbon footprint. The company aims to have no carbon emissions in Europe by 2040 and globally by 2050 (flixbus.com). 
@@ -23,6 +25,7 @@ Flixbus is a company launched in 2013, based in Münich, Germany. The company pr
 ![Flixbus](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/pexels-vladimirsrajber-29093612.jpg)
 
 _Image credit: Vladimir Srajber_
+
 
 ## 2. Opening the app
 
