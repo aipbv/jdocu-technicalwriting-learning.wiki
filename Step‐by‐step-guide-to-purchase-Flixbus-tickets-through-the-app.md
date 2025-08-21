@@ -80,6 +80,7 @@ The button highlighted in the green circle, showing arrows pointing up and down,
 
 :red_square:    - :arrow_left: takes the user back to the main menu. <br>
 :red_square:    - :x: deletes text in the search field. <br>
+:green_square:  - displays the text written in the search field. <br>
 :blue_square:   - displays the header in bold text containing the name of the continent or country in the search result. <br>
 :purple_square: - displays the results that match the text in the search query.<br>
 
