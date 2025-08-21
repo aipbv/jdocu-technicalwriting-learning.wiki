@@ -79,8 +79,8 @@ The button highlighted in the green circle, showing arrows pointing up and down,
 ![location2-3](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location%202-3.jpg)
 
 :red_square:    - :arrow_left: takes the user back to the main menu. <br>
-:red_square:    - :x: deletes text in the search field.
-:blue_square:   - displays the header in bold text containing the name of the continent or country in the search result.
+:red_square:    - :x: deletes text in the search field. <br>
+:blue_square:   - displays the header in bold text containing the name of the continent or country in the search result. <br>
 :purple_square: - displays the results that match the text in the search query.<br>
 
 Since Flixbus operates on several continents and countries, the search engine may show localities bearing the same name in different countries, such as Amsterdam (Netherlands, Europe) and Amsterdam (United States). The app will therefore categorize each location by adding the name of the continent or country as a header in bold letters, and under which the user shall find the search results (name of the city and country). 
