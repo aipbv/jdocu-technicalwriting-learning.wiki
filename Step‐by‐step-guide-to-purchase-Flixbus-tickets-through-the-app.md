@@ -40,12 +40,12 @@ Referring to the location where you want to begin and end your journey.
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Departing" and "Return"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-Referring to the dates when the journey begins to the target and original location (the second is optional).
+Referring to the dates of travel to the target and original location (the second is optional).
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Passengers/Bikes"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-It allows the user to increase/decrease the number of adults, children of bikes traveling.
+Increase/decrease the number of adults, children, or bikes traveling.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Search"**
