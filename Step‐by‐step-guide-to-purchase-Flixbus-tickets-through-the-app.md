@@ -69,10 +69,21 @@ Now that we have presented the main menu, we can further detail the use of each 
 ![Location1](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location1.jpg)
 
 
-:green_square: - Fields containing departure and arrival location. <br>
+:green_square: - Fields containing departure and arrival locations. <br>
 :green_circle: - Button that swaps locations between fields.
 
 As stated above, the "From" and "To" spaces set the location where the user wishes to start his/her journey and where the user wants to travel to.  By tapping on the field, the app will prompt the user to write in the name of the location. The app will provide suggestions for locations that match the text or letters written in the text box. 
 
 The button highlighted in the green circle, showing arrows pointing up and down, enables the user to swap cities between fields. In the example above, should the option be activated, the departure city would be Berlin, and the target city would be Bucharest.
 
+![location2-3](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location%202-3.jpg)
+
+:red_square:    - :arrow_left: takes the user back to the main menu. <br>
+:red_square:    - :x: deletes text in the search field.
+:blue_square:   - displays the header in bold text containing the name of the continent or country in the search result.
+:purple_square: - displays the results that match the text in the search query.<br>
+
+Since Flixbus operates on several continents and countries, the search engine may show localities bearing the same name in different countries, such as Amsterdam (Netherlands, Europe) and Amsterdam (United States). The app will therefore categorize each location by adding the name of the continent or country as a header in bold letters, and under which the user shall find the search results (name of the city and country). 
+
+By typing more letters in the search field, the app will show narrower results. 
+The user should select their preferred location of departure.
