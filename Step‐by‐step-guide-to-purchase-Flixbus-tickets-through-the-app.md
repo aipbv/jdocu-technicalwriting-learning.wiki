@@ -10,8 +10,8 @@ This guide is created for the Flixbus Android app version: 9.62.2.
 ## Table of Contents
 1. [What is FlixBus?](#1-what-is-flixbus?)
 2. [Opening the app](#2-opening-the-app)
-3. Selecting the departure/destination location (#3-selecting-the-departure/destination-location)
-3.1. Exploring travel options
+3. [Selecting the departure/destination location](#3-selecting-the-departure/destination-location) <br>
+3.1. Exploring travel options <br>
 3.2. Filtering the search results
 4. Filling in the personal information
 5. Seat Selection
@@ -57,7 +57,9 @@ By tapping this button, the app will display the available travel options.
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Explore"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-This option prompts a map where the user can see possible travel locations.
+This option prompts a map where the user can see possible travel locations.<br/>
+<br>
+
 
 ## 3. Selecting the departure/destination location
 
