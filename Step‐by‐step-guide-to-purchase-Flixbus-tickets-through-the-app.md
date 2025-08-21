@@ -8,7 +8,7 @@ This guide is created for the Flixbus Android app version: 9.62.2.
 
 
 ## Table of Contents
-1. [What is FlixBus?](#1-what-is-flixbus?)
+1. [What is FlixBus?](#1-what-is-flixbus)
 2. [Opening the app](#2-opening-the-app)
 3. [Selecting the departure/destination location](#3-selecting-the-departuredestination-location) <br>
 3.1. Exploring travel options <br>
@@ -63,4 +63,16 @@ This option prompts a map where the user can see possible travel locations.<br/>
 
 ## 3. Selecting the departure/destination location
 
+Now that we have presented the main menu, we can further detail the use of each option on the screen. We shall begin by assisting the user in setting the locations (departure/arrival), the date, and the number of people/bikes. Let's begin with a detailed view of the screen.
+
+
+![Location1](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location1.jpg)
+
+
+:green_square: - Fields containing departure and arrival location. <br>
+:green_circle: - Button that swaps locations between fields.
+
+As stated above, the "From" and "To" spaces set the location where the user wishes to start his/her journey and where the user wants to travel to.  By tapping on the field, the app will prompt the user to write in the name of the location. The app will provide suggestions for locations that match the text or letters written in the text box. 
+
+The button highlighted in the green circle, showing arrows pointing up and down, enables the user to swap cities between fields. In the example above, should the option be activated, the departure city would be Berlin, and the target city would be Bucharest.
 
