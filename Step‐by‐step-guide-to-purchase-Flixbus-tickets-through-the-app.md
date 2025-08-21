@@ -28,20 +28,31 @@ _Image credit: Vladimir Srajber_
 
 
 ## 2. Opening the app
-<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="200" align="left" style="margin-right: 150px;"> <br> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menus. We'll dive into each section one by one. :bus::green_book:**
+<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="250" align="left" style="margin-right: 150px;"> <br> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menus. 
+We'll dive into each section one by one. :bus::green_book:**
 
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"From" and "To"** - referring to the location where you want to begin and end your journey.
+**"From" and "To"**
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+Referring to the location where you want to begin and end your journey.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Departing" and "Return"** - referring to the dates when the journey begins to the target and original location (the second is optional).
+**"Departing" and "Return"**
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+Referring to the dates when the journey begins to the target and original location (the second is optional).
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Passengers/Bikes"** - it allows the user to increase/decrease the number of adults, children, or bikes traveling on the bus.
+**"Passengers/Bikes"**
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+It allows the user to increase/decrease the number of adults, children, or bikes traveling on the bus.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Search"** - once the travel details are set, by tapping this button, the app will display the available travel options.
+**"Search"**
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+Once the travel details are set, by tapping this button, the app will display the available travel options.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Explore"** - if the user is undecided about where to travel, this option prompts a map where the user can explore travel locations.
+**"Explore"**
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+If the user is undecided about where to travel, this option prompts a map where the user can explore travel locations.
