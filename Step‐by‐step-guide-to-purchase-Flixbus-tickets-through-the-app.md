@@ -1,10 +1,10 @@
-# Step-by-step guide to purchase Flixbus tickets through the Flixbus Android app
+# Step-by-step guide to purchasing Flixbus tickets through the Flixbus Android app
 
 _Disclaimer: I am not affiliated in any way with Flixbus. This guide is created for the completion of the Technical Writing course made by "JPDocu School of Technical Writing" on Udemy._
 
 **Prerequisites:** You have to own an Android device compatible with the Flixbus app (Android 6.0 or newer) and have it downloaded through the Google Play App Store.
 
-This guide is created for the Flixbus Android app version: 9.61.0.
+This guide is created for the Flixbus Android app version: 9.62.2.
 
 
 ## Table of Contents
@@ -20,7 +20,7 @@ This guide is created for the Flixbus Android app version: 9.61.0.
 
 ## 1. What is Flixbus?
 
-Flixbus is a company launched in 2013, based in Münich, Germany. The company provides bus transportation in more than 40 countries, spanning four continents, offering services to more than 400 million customers worldwide. It offers a range of budget-friendly options for traveling with a reduced carbon footprint. The company aims to have no carbon emissions in Europe by 2040 and globally by 2050 (flixbus.com). 
+Flixbus is a company launched in 2013, based in Münich, Germany. The company provides bus transportation in more than 40 countries, spanning four continents, offering services to more than 400 million customers worldwide. It offers a range of budget-friendly options for traveling with a reduced carbon footprint. The company aims to have no carbon emissions in Europe by 2040 and globally by 2050 (flixbus.com). For more information about the company, please click [here](https://www.flixbus.co.uk/company/about-flixbus).
 
 ![Flixbus](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/pexels-vladimirsrajber-29093612.jpg)
 
@@ -28,13 +28,20 @@ _Image credit: Vladimir Srajber_
 
 
 ## 2. Opening the app
-
-We will explore each option presented on the display.
-
+<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="200" align="left" style="margin-right: 150px;"> <br> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menus. We'll dive into each section one by one. :bus::green_book:**
 
 
-<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/GIF_20250731_123108_303.gif" width="200" align="left" style="margin-right: 150px;">
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-Upon opening the app, you will be greeted with the home screen of the app, which will display the following.
+**"From" and "To"** - referring to the location where you want to begin and end your journey.
 
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+**"Departing" and "Return"** - referring to the dates when the journey begins to the target and original location (the second is optional).
 
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+**"Passengers/Bikes"** - it allows the user to increase/decrease the number of adults, children, or bikes traveling on the bus.
+
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+**"Search"** - once the travel details are set, by tapping this button, the app will display the available travel options.
+
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+**"Explore"** - if the user is undecided about where to travel, this option prompts a map where the user can explore travel locations.
