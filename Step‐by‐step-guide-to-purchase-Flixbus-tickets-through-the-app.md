@@ -10,7 +10,7 @@ This guide is created for the Flixbus Android app version: 9.62.2.
 ## Table of Contents
 1. [What is FlixBus?](#1-what-is-flixbus?)
 2. [Opening the app](#2-opening-the-app)
-3. [Selecting the departure/destination location](#3-selecting-the-departure/destination-location) <br>
+3. [Selecting the departure/destination location](#3-selecting-the-departuredestination-location) <br>
 3.1. Exploring travel options <br>
 3.2. Filtering the search results
 4. Filling in the personal information
