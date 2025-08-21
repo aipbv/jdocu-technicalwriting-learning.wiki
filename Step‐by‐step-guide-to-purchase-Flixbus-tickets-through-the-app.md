@@ -32,7 +32,6 @@ _Image credit: Vladimir Srajber_
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 We'll dive into each section one by one. :bus::green_book:**
 
-
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"From" and "To"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
