@@ -28,7 +28,8 @@ _Image credit: Vladimir Srajber_
 
 
 ## 2. Opening the app
-<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="250" align="left" style="margin-right: 150px;"> <br> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menus. 
+<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="250" align="left" style="margin-right: 150px;"> <br> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menus.
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
 We'll dive into each section one by one. :bus::green_book:**
 
 
@@ -40,7 +41,9 @@ Referring to the location where you want to begin and end your journey.
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Departing" and "Return"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-Referring to the dates of travel to the target and original location (the second is optional).
+Referring to the dates of travel to the target and original location
+<br> &nbsp; &nbsp; &nbsp; &nbsp;
+The latter is optional.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Passengers/Bikes"**
