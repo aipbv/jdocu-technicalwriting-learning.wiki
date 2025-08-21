@@ -45,14 +45,14 @@ Referring to the dates when the journey begins to the target and original locati
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Passengers/Bikes"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-It allows the user to increase/decrease the number of adults, children, or bikes traveling on the bus.
+It allows the user to increase/decrease the number of adults, children of bikes traveling.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Search"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-Once the travel details are set, by tapping this button, the app will display the available travel options.
+By tapping this button, the app will display the available travel options.
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 **"Explore"**
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
-If the user is undecided about where to travel, this option prompts a map where the user can explore travel locations.
+This option prompts a map where the user can explore travel locations.
