@@ -28,8 +28,10 @@ _Image credit: Vladimir Srajber_
 
 
 ## 2. Opening the app
-<img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif" width="250" align="left" style="margin-right: 75px;"> &nbsp; &nbsp; &nbsp; &nbsp; **The home screen will display the following menu.
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
+<br>
+![Opening the app](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/32f9a3a90e5f4616827a78f8f4322c0c.gif)
+<br>
+This is the screen that the user will see when opening the app. <br>
 We'll dive into each section one by one. :bus::green_book:**
 
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
@@ -59,6 +61,7 @@ By tapping this button, the app will display the available travel options.
 <br> &nbsp; &nbsp; &nbsp; &nbsp;
 This option prompts a map where the user can see possible travel locations.<br/>
 <br>
+The menus at the bottom of the screen, horizontally (i.e., Tickets, Timetable, More), are not covered in this section.
 
 
 ## 3. Selecting the departure/destination location
