@@ -32,34 +32,16 @@ _Image credit: Vladimir Srajber_
 <br>
 <br>
 This is the screen that the user will see when opening the app. <br>
-We'll dive into each section one by one. :bus::green_book:**
-
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"From" and "To"**
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-Referring to the location where you want to begin and end your journey.
-
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Departing" and "Return"**
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-Referring to the dates of travel to the target and original locations.
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-The "Return" date is optional.
-
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Passengers/Bikes"**
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-Increase/decrease the number of adults, children, or bikes traveling.
-
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Search"**
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-By tapping this button, the app will display the available travel options.
-
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-**"Explore"**
-<br> &nbsp; &nbsp; &nbsp; &nbsp;
-This option prompts a map where the user can see possible travel locations.<br/>
+**We'll dive into each section one by one. :bus::green_book:**
+<br>
+| Menu | Explanation |
+--- | --- |
+**From and To** | Referring to the location where you want to begin and end your journey.
+**Departing and Return** | Referring to the dates of travel to the target and original locations. "Return" is optional.
+**Passengers/Bikes** | Increase/decrease the number of adults, children, or bikes traveling.
+**Search** | By tapping this button, the app will display the available travel options based on data added by the user.
+**Explore** | This option prompts a map where the user can see possible travel locations.
+<br>
 <br>
 The menus at the bottom of the screen, horizontally (i.e., Tickets, Timetable, More), are not covered in this section.
 <br>
