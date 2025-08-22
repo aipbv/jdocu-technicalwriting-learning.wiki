@@ -10,9 +10,10 @@ This guide is created for the Flixbus Android app version: 9.62.2.
 ## Table of Contents
 1. [What is FlixBus?](#1-what-is-flixbus)
 2. [Opening the app](#2-opening-the-app)
-3. [Selecting the departure/destination location](#3-selecting-the-departuredestination-location) <br>
-3.1. Exploring travel options <br>
-3.2. Filtering the search results
+3. [Setting up the travel](#3-setting-up-the-travel) <br>
+3.1. [Destination](#31-destination) <br>
+3.2. [Date](#32-date) <br>
+3.3. Passengers/Bikes <br>
 4. Filling in the personal information
 5. Seat Selection
 6. Final Steps.
@@ -46,11 +47,13 @@ The menus at the bottom of the screen, horizontally (i.e., Tickets, Timetable, M
 <br>
 <br>
 
-## 3. Selecting the departure/destination location
+## 3. Setting up the travel
 <br>
 Now that we have presented the main menu, we can further detail the use of each option on the screen. We shall begin by assisting the user in setting the locations (departure/arrival), the date, and the number of people/bikes. Let's begin with a detailed view of the screen. The menus will be highlighted using colored circles or squares, and the index for all of them will be placed under each screenshot. For instance, a field represented in a green square will be shown in the index as a :green_square:, a field drawn in a red square will be shown as :red_square:, and so on.
 <br>
 <br>
+
+### 3.1. Destination
 
 ![Location1](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location1.jpg)
 
@@ -73,3 +76,7 @@ The button highlighted in the green circle, showing arrows pointing up and down,
 
 By typing more letters in the search field, the app will show narrower results. 
 The user should select their preferred departure location.
+<br>
+<br>
+
+### 3.2. Date
