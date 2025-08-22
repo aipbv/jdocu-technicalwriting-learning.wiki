@@ -53,7 +53,7 @@ Now that we have presented the main menu, we can further detail the use of each 
 <br>
 
 ![Location1](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location1.jpg)
-<br>
+
 :green_square: - Fields containing departure and arrival locations. <br>
 :green_circle: - Button that swaps locations between fields.
 
@@ -72,4 +72,4 @@ The button highlighted in the green circle, showing arrows pointing up and down,
 :exclamation: Since Flixbus operates on several continents and countries, the search engine may show localities bearing the same name in different countries, such as Amsterdam (Netherlands, Europe) and Amsterdam (United States). The app will therefore categorize each location by adding the name of the continent or country as a header in bold letters, and under which the user shall find the search results (name of the city and country). 
 
 By typing more letters in the search field, the app will show narrower results. 
-The user should select their preferred location of departure.
+The user should select their preferred departure location.
