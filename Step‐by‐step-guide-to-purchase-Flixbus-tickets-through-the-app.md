@@ -43,7 +43,7 @@ This is the screen that the user will see when opening the app. <br>
 **Search** | By tapping this button, the app will display the available travel options based on data added by the user.
 **Explore** | This option prompts a map where the user can see possible travel locations.
 <br>
-The menus at the bottom of the screen, horizontally (i.e., Tickets, Timetable, More), are not covered in this section.
+The menus placed horizontally at the bottom of the screen (i.e., Tickets, Timetable, More) are not covered in this section.
 <br>
 <br>
 
@@ -79,4 +79,4 @@ The user should select their preferred departure location.
 <br>
 <br>
 
-### 3.2. Date
+### 3.2. Dates
