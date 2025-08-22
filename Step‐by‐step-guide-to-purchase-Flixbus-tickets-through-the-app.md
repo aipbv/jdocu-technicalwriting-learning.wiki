@@ -42,18 +42,17 @@ This is the screen that the user will see when opening the app. <br>
 **Search** | By tapping this button, the app will display the available travel options based on data added by the user.
 **Explore** | This option prompts a map where the user can see possible travel locations.
 <br>
-<br>
 The menus at the bottom of the screen, horizontally (i.e., Tickets, Timetable, More), are not covered in this section.
 <br>
 <br>
-## 3. Selecting the departure/destination location
 
+## 3. Selecting the departure/destination location
+<br>
 Now that we have presented the main menu, we can further detail the use of each option on the screen. We shall begin by assisting the user in setting the locations (departure/arrival), the date, and the number of people/bikes. Let's begin with a detailed view of the screen. The menus will be highlighted using colored circles or squares, and the index for all of them will be placed under each screenshot. For instance, a field represented in a green square will be shown in the index as a :green_square:, a field drawn in a red square will be shown as :red_square:, and so on.
 <br>
 <br>
 ![Location1](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/location1.jpg)
-
-
+<br>
 :green_square: - Fields containing departure and arrival locations. <br>
 :green_circle: - Button that swaps locations between fields.
 
@@ -69,7 +68,7 @@ The button highlighted in the green circle, showing arrows pointing up and down,
 :blue_square:   - displays the header in bold text containing the name of the continent or country in the search result. <br>
 :purple_square: - displays the results that match the text in the search query.<br>
 
-Since Flixbus operates on several continents and countries, the search engine may show localities bearing the same name in different countries, such as Amsterdam (Netherlands, Europe) and Amsterdam (United States). The app will therefore categorize each location by adding the name of the continent or country as a header in bold letters, and under which the user shall find the search results (name of the city and country). 
+:exclamation: Since Flixbus operates on several continents and countries, the search engine may show localities bearing the same name in different countries, such as Amsterdam (Netherlands, Europe) and Amsterdam (United States). The app will therefore categorize each location by adding the name of the continent or country as a header in bold letters, and under which the user shall find the search results (name of the city and country). 
 
 By typing more letters in the search field, the app will show narrower results. 
 The user should select their preferred location of departure.
