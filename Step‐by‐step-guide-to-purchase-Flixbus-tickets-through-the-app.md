@@ -109,10 +109,12 @@ Upon opening the calendar, the user will see that the current date is selected b
 ![Date2](https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/94c2796647524803ba1637e39a8ff486.gif)
 
 <br>
-If the user wants to travel in another year, he/she may tap on the area displaying the "August 2025" (:green_square:), which will display a screen offering options to select a year. The author of this guide recommends this option if one should book a ticket for the following year (i.e., 2026). However, tickets may not appear for certain routes in advance or may be subject to change before the travel takes place. It is important to keep in mind that if tickets are purchased, should any change occur, Flixbus will announce the user via SMS and/or e-mail.
+If the user wants to travel in another year, he/she may tap on the area displaying the "August 2025" (:green_square:), which will display a screen offering options to select a year. The author of this guide recommends this option if one should book a ticket for the following year (i.e., 2026). However, tickets may not appear for certain routes in advance or may be subject to change before the travel takes place. It is important to keep in mind that if tickets are purchased, should any change occur, Flixbus will announce the user via SMS and/or e-mail. <br>
+<br>
 
 <img src="https://github.com/aipbv/jdocu-technicalwriting-learning/blob/main/date2.jpg" alt="alt text" width="250"/>
 
+<br>
 <br>
 :yellow_square: – Shows the date selected within the calendar. <br>
 ⬜ – Pencil allows the user to input the date manually. <br>
